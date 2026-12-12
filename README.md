@@ -43,8 +43,16 @@ Status:       Building cool projects & open to collaborations ✨
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
+---
+
 ### 🎯 Focus Areas
 `Artificial Intelligence` `Machine Learning` `Backend Systems` `Task Automation` `Software Engineering`
+
+---
+
+### 🚧 Currently Working On
+
+- 🌱 **[EcoSort AI (`Eco-AI-App`)](https://github.com/Faizan-15/Eco-AI-App)** — Developing a cross-platform **Flutter** & **Dart** mobile application powered by machine learning and camera/gallery image processing for automated waste sorting and eco-classification.
 
 ---
 
