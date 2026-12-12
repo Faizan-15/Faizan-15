@@ -50,9 +50,11 @@ Status:       Building cool projects & open to collaborations ✨
 
 ---
 
-### 🚧 Currently Working On
+### 🚀 Featured Projects
 
-- 🌱 **[EcoSort AI (`Eco-AI-App`)](https://github.com/Faizan-15/Eco-AI-App)** — Developing a cross-platform **Flutter** & **Dart** mobile application powered by machine learning and camera/gallery image processing for automated waste sorting and eco-classification.
+| Project | Description | Tech Stack |
+|---|---|:---:|
+| **🌱 EcoSort AI** *(In Progress)* | Cross-platform mobile app using on-device ML and image recognition for smart waste classification | `Flutter` `Dart` `ML` |
 
 ---
 
