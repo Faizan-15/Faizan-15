@@ -54,7 +54,7 @@ Status:       Building cool projects & open to collaborations ✨
 
 | Project | Description | Tech Stack |
 |---|---|:---:|
-| **🌱 EcoSort AI** *(In Progress)* | Cross-platform mobile app using on-device ML and image recognition for smart waste classification | `Flutter` `Dart` `ML` |
+| **🌱 EcoSort AI** *(Completed)* | Cross-platform mobile app using on-device ML and image recognition for smart waste classification | `Flutter` `Dart` `ML` |
 
 ---
 
