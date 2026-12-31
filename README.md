@@ -49,13 +49,14 @@ Status:       Building cool projects & open to collaborations ✨
 `Artificial Intelligence` `Machine Learning` `Backend Systems` `Task Automation` `Software Engineering`
 
 ---
-
 ### 🚀 Featured Projects
 
 | Project | Description | Tech Stack |
 |---|---|:---:|
-| **🌱 EcoSort AI** *(Completed)* | Cross-platform mobile app using on-device ML and image recognition for smart waste classification | `Flutter` `Dart` `ML` |
-
+| **[🌱 EcoSort AI](https://github.com/Faizan-15/Eco-AI-App)** *(Completed)* | Cross-platform mobile app using on-device TensorFlow Lite and image recognition for smart waste classification | `Flutter` `Dart` `TFLite` |
+| **[🩺 AI Medical Symptom Checker](https://github.com/Faizan-15/AI-Medical-Symptom-Checker)** *(v1.4.0)* | Production-grade backend API with Zod validation, structured logging, Sentry telemetry, Docker, and CI/CD | `Node.js` `Express` `MongoDB` |
+| **[🌦️ AI Weather Prediction System](https://github.com/Faizan-15/AI_Weather_Prediction_System)** | Interactive web app forecasting weather trends using Support Vector Machines (SVR/SVC) | `Python` `Scikit-Learn` `Streamlit` |
+| **[🧠 AI Email Intelligence](https://github.com/minazakk/AI-Email-Intelligence-Smart-Reply-System)** | Contributed ML classification and Celery task-queue modules for automated email triage and smart replies | `Python` `Celery` `ML` |
 ---
 
 ### 🏆 Highlights & Activities
