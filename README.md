@@ -52,7 +52,7 @@ Status:       Building cool projects & open to collaborations ✨
 ---
 
 ### 🎯 Focus Areas
-`Artificial Intelligence` `Machine Learning` `Backend Systems` `Task Automation` `Software Engineering`
+`Artificial Intelligence` `Machine Learning` `Backend Systems` `Mobile App Dev` `Task Automation` `Software Engineering`
 
 ---
 ### 🚀 Featured Projects
