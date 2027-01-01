@@ -63,6 +63,8 @@ Status:       Building cool projects & open to collaborations ✨
 | **[🩺 AI Medical Symptom Checker](https://github.com/Faizan-15/AI-Medical-Symptom-Checker)** *(v1.4.0)* | Production-grade backend API with Zod validation, structured logging, Sentry telemetry, Docker, and CI/CD | `Node.js` `Express` `MongoDB` |
 | **[🌦️ AI Weather Prediction System](https://github.com/Faizan-15/AI_Weather_Prediction_System)** | Interactive web app forecasting weather trends using Support Vector Machines (SVR/SVC) | `Python` `Scikit-Learn` `Streamlit` |
 | **[🧠 AI Email Intelligence](https://github.com/minazakk/AI-Email-Intelligence-Smart-Reply-System)** | Contributed ML classification and Celery task-queue modules for automated email triage and smart replies | `Python` `Celery` `ML` |
+| **[💸 Smart Expense Tracker](https://github.com/Faizan-15/SmartExpenseTracker)** | Full-stack expense tracking app with Firebase Auth, Express REST API, and local MongoDB persistence | `Flutter` `Node.js` `MongoDB` |
+| **[😴 Sleep Quality Predictor](https://github.com/Faizan-15/SleepQualityPredictor-TFLite-Android)** | On-device deep neural network mobile app predicting sleep quality using TensorFlow Lite | `Flutter` `TFLite` `DNN` |
 ---
 
 ### 🏆 Highlights & Activities
