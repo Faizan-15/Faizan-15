@@ -91,7 +91,7 @@ Status:       Building cool projects & open to collaborations ✨
 
 <div align="center">
 
-### ⭐ Feel free to star a repo or reach out — always open to collaborating!
+### ⭐ Feel free to star a repo, reach out to collaborate, or message me if you need help getting started with Python, AI, or CS fundamentals!
 
 <img src="https://komarev.com/ghpvc/?username=Faizan-15&style=flat-square&color=2EC4B6" alt="Profile views" />
 
